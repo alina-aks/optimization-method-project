@@ -1,0 +1,16 @@
+{
+  "products": [
+    {"name": "Ручки", "mu": 18, "sigma": 4, "K": 400, "h": 18, "p": 500, "c": 40, "v": 1},
+    {"name": "Тетради", "mu": 12, "sigma": 3, "K": 350, "h": 16, "p": 400, "c": 30, "v": 1},
+    {"name": "Блокноты", "mu": 8, "sigma": 2, "K": 450, "h": 24, "p": 700, "c": 70, "v": 2}
+  ],
+  "warehouse_capacity": 1300,
+  "budget": 52000,
+  "service_level": 0.95,
+  "lead_time_probabilities": {"2": 0.25, "3": 0.5, "4": 0.25},
+  "days_per_year": 365,
+  "epsilon_s": 0.01,
+  "epsilon_L": 0.000001,
+  "max_iterations_broken_lines": 10000,
+  "max_iterations_bisection": 200
+}

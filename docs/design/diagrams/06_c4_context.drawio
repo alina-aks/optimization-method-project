@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="06_c4_context">
+    <mxGraphModel grid="1" page="1" pageWidth="315" pageHeight="268">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="Аналитик&#10;[Person]" style="whiteSpace=wrap;html=0;fontSize=11;strokeColor=#455a64;fillColor=#eaf2f8;rounded=1;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="55.4992" y="30.0" width="74.0016" height="36.0" />
+        </mxCell>
+        <mxCell id="3" value="Решатель запасов&#10;[Software System]" style="whiteSpace=wrap;html=0;fontSize=11;strokeColor=#455a64;fillColor=#eaf2f8;rounded=1;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="30.500799999999998" y="116.0" width="123.9984" height="36.0" />
+        </mxCell>
+        <mxCell id="4" value="Локальные файлы&#10;[External storage]" style="whiteSpace=wrap;html=0;fontSize=11;strokeColor=#455a64;fillColor=#eaf2f8;rounded=1;" parent="1" vertex="1">
+          <mxGeometry as="geometry" x="30.0004" y="202.0" width="124.9992" height="36.0" />
+        </mxCell>
+        <mxCell id="5" value="Запускает CLI" style="html=0;fontSize=9;strokeColor=#455a64;rounded=0;endArrow=block;endFill=1;" parent="1" edge="1" source="2" target="3">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint x="57.230000000000004" y="66.1" as="sourcePoint" />
+            <mxPoint x="53.42" y="109.38" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="45.95" y="74.08000000000001" />
+              <mxPoint x="37.72" y="84.38999999999999" />
+              <mxPoint x="43.5" y="96.0" />
+              <mxPoint x="45.96" y="100.94999999999999" />
+              <mxPoint x="49.44" y="105.41" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6" value="Итог, stdout" style="html=0;fontSize=9;strokeColor=#455a64;rounded=0;endArrow=block;endFill=1;" parent="1" edge="1" source="3" target="2">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint x="105.91" y="115.6" as="sourcePoint" />
+            <mxPoint x="108.82" y="75.53999999999999" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="111.02" y="106.91999999999999" />
+              <mxPoint x="115.07" y="96.13999999999999" />
+              <mxPoint x="112.5" y="86.0" />
+              <mxPoint x="111.61" y="82.5" />
+              <mxPoint x="110.32" y="78.96000000000001" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7" value="Читает / пишет JSON, файловая система" style="html=0;fontSize=9;strokeColor=#455a64;rounded=0;endArrow=block;endFill=1;" parent="1" edge="1" source="3" target="4">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint x="92.5" y="152.4" as="sourcePoint" />
+            <mxPoint x="92.5" y="191.68" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="92.5" y="163.74" />
+              <mxPoint x="92.5" y="178.77" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

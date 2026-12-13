@@ -33,12 +33,18 @@ python3 -m src.plot_example --input data/result.json --output-dir ../docs/diagra
 
 Описание формата входного JSON, параметров и ошибок есть в [README приложения](app/README.md).
 
-## Оглавление
+## Методы оптимизации
 
-1. [а) Анализ текстовой формулировки](docs/01_analysis.md)
-2. [б) Математическая постановка](docs/02_formulation.md)
-3. [в) Анализ постановки и схема решения](docs/03_solution_scheme.md)
-4. [г) Алгоритм по ГОСТ 19.701-90](docs/04_algorithm.md)
-5. [д) Реализация приложения](app/README.md)
-6. [е) Пример решения](docs/05_example.md)
-7. [ж) Заключение](docs/06_conclusion.md)
+1. [Анализ](docs/01_analysis.md)
+2. [Математическая постановка](docs/02_formulation.md)
+3. [Схема решения](docs/03_solution_scheme.md)
+4. [Алгоритм](docs/04_algorithm.md)
+5. [Приложение](app/README.md)
+6. [Пример решения](docs/05_example.md)
+7. [Заключение](docs/06_conclusion.md)
+
+## Проектирование информационных систем
+
+- [Дизайн-документ](docs/design/design-document.md)
+- [Исходники диаграмм](docs/design/diagrams/)
+- [Изображения](docs/design/images/)
